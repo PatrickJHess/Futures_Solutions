@@ -4,7 +4,7 @@
 ## **Imports and Instantiations**
 * **Get `financial_quant`**  
 * **Import needed libraries and modules**  
-* **Instantiate FredReader, MASSIVEReader, and static_futures_data**
+* **Instantiate MASSIVEReader**
 
 ```py
 # Use Python's built-in urllib to fetch the remote setup script
@@ -25,7 +25,6 @@ import numpy as np
 # Instantiate the data pipelines from the financial_quant package
 fred_data = fq.FredReader()
 massive_data = fq.MASSIVEReader(calls_per_minute=5)
-static_futures_data from fq.static_futures_data
 ```
 ---
 # Step 2
