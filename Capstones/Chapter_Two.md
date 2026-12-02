@@ -1,4 +1,4 @@
-# **Solution Capstone Data Pipeline**
+# **Solution Capstone Implied Repo And Arbitrage**
 
 # Step 1
 ## **Imports and Instantiations**
@@ -114,8 +114,7 @@ display(sofr_index.iloc[-10:-4])
 display(df_sofr_sep.iloc[-10:-4])
 display(df_sp500_dec.iloc[-10:-4])
 display(dividend_data.iloc[-10:-4])
-
-## Required Functions
+```
 ```py
 # Re-index both futures contracts to their official CME settlement date ('session_end_date')
 # so holiday sessions (such as Labor Day) align cleanly before joining with external series
